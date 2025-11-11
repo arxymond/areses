@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use Inertia\Inertia;
+
+class GuestController extends Controller
+{
+    public function index(): \Inertia\Response
+    {
+        return Inertia::render('Welcome', [
+            'stats' => [
+                'totalFeeds' => 42,
+                'unreadPosts' => 128,
+            ],
+        ]);
+    }
+}
